@@ -1,4 +1,6 @@
-# Kirthik G — Personal Developer Portfolio
+# Kirthik G. — Personal Portfolio
+
+**Live Website:** https://kirthik-portfolio.vercel.app
 
 Personal portfolio website for **Kirthik G** — *Aspiring Software Engineer | AI & Full-Stack Development* (B.Tech Information Technology, Nehru Institute of Technology, Coimbatore · Expected Graduation: 2027).
 
