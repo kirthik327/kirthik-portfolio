@@ -1,0 +1,37 @@
+/* ==========================================================================
+   KIRTHIK G — Motion Safety & GPU Layer Hints
+   All content stays visible by default (never permanently hidden without JS).
+   ========================================================================== */
+
+@keyframes softPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.84); }
+}
+
+.hero__meta-status::before {
+  animation: softPulse 2.8s ease-in-out infinite;
+}
+
+.scroll-progress__bar,
+.timeline__progress,
+.hero__glow {
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .cursor-ring {
+    display: none !important;
+  }
+}

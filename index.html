@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kirthik G — Aspiring Software Engineer | AI &amp; Full-Stack Development</title>
+  <meta name="description" content="Personal portfolio of Kirthik G — B.Tech Information Technology student at Nehru Institute of Technology, Coimbatore. Selected projects in AI, full-stack web engineering, and interactive frontend design.">
+  <meta name="theme-color" content="#0C0C0B">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C0C0B'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23C89B4F'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Scroll Progress Rail -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Custom Desktop Cursor -->
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true">
+    <span class="cursor-ring__label" id="cursor-label">View</span>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Kirthik G home">
+        <span class="nav__dot" aria-hidden="true"></span>
+        <span>Kirthik G</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary navigation">
+        <a href="#about" class="nav__link">About</a>
+        <a href="#work" class="nav__link">Work</a>
+        <a href="#certifications" class="nav__link">Achievement</a>
+        <a href="#experience" class="nav__link">Experience</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <div class="nav__social">
+        <a href="https://github.com/kirthik327" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/kirthik-g-67a9132a3/" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+        </a>
+      </div>
+
+      <button type="button" class="nav__toggle" id="menu-open" aria-expanded="false" aria-controls="mobile-menu">Menu +</button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-menu__top">
+      <span class="nav__brand"><span class="nav__dot"></span><span>Kirthik G</span></span>
+      <button type="button" class="nav__toggle" id="menu-close" style="display:inline-flex;">Close ×</button>
+    </div>
+
+    <nav class="mobile-menu__links" aria-label="Mobile links">
+      <a href="#about" class="mobile-menu__link">About <span>01</span></a>
+      <a href="#work" class="mobile-menu__link">Work <span>02</span></a>
+      <a href="#certifications" class="mobile-menu__link">Achievement <span>03</span></a>
+      <a href="#experience" class="mobile-menu__link">Experience <span>04</span></a>
+      <a href="#skills" class="mobile-menu__link">Skills <span>05</span></a>
+      <a href="#contact" class="mobile-menu__link">Contact <span>06</span></a>
+    </nav>
+
+    <div class="mobile-menu__foot">
+      <a href="https://github.com/kirthik327" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/kirthik-g-67a9132a3/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">LinkedIn ↗</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+
+    <!-- ====================================================================
+         01 — CINEMATIC HERO
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__grid-bg" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__meta">
+        <span class="hero__meta-status">B.Tech IT · Class of 2027</span>
+        <span>Nehru Institute of Technology, Coimbatore</span>
+      </div>
+
+      <div class="container hero__main-grid">
+        <div class="hero__center">
+          <h1 id="hero-heading" class="hero__title">
+            <span class="hero__line"><span>Kirthik G.</span></span>
+            <span class="hero__line hero__title-role"><span>Software</span></span>
+            <span class="hero__line hero__title-role"><span>Engineer<span class="hero__serif">.</span></span></span>
+          </h1>
+        </div>
+
+        <!-- Interactive CSS3 3D Precision Gyroscopic Sculpture -->
+        <div class="hero-3d" id="hero-3d" aria-hidden="true">
+          <div class="hero-3d__rig" id="hero-3d-rig">
+            <div class="gyro-ring gyro-ring--outer">
+              <span class="gyro-tick"></span>
+            </div>
+            <div class="gyro-ring gyro-ring--mid"></div>
+            <div class="gyro-ring gyro-ring--inner"></div>
+            <div class="gyro-plane gyro-plane--a"></div>
+            <div class="gyro-plane gyro-plane--b"></div>
+            <div class="gyro-plane gyro-plane--c"></div>
+            <div class="gyro-core"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__bottom">
+        <div class="hero__intro">
+          <p class="hero__role">Aspiring Software Engineer | AI &amp; Full-Stack Development</p>
+          <p class="hero__desc">
+            Building purposeful web applications, intelligent software tools, and crafted frontend experiences with clean engineering discipline.
+          </p>
+        </div>
+
+        <div class="hero__actions">
+          <a href="#work" class="btn btn--primary magnetic">
+            <span>Selected Work</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a href="https://github.com/kirthik327" target="_blank" rel="noopener noreferrer" class="btn btn--ghost magnetic">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/kirthik-g-67a9132a3/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost magnetic">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02 — ABOUT (Verified Concise Profile Summary)
+         ==================================================================== -->
+    <section id="about" class="section section--elevated">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="eyebrow">01 / About</span>
+            <h2 class="section-head__title">Focused on Clean <em>Engineering.</em></h2>
+          </div>
+          <p class="section-head__right">
+            Combining full-stack web fundamentals with growing depth in artificial intelligence and machine learning.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <p class="about__statement reveal">
+            I&apos;m Kirthik G, an undergraduate Information Technology student building <em>practical web platforms</em>, intelligent applications, and thoughtfully crafted interfaces.
+          </p>
+
+          <dl class="about__facts reveal">
+            <div class="about__fact">
+              <span>Degree</span>
+              <span>B.Tech — IT</span>
+            </div>
+            <div class="about__fact">
+              <span>Institution</span>
+              <span>NIT, Coimbatore</span>
+            </div>
+            <div class="about__fact">
+              <span>Graduation</span>
+              <span>Expected 2027</span>
+            </div>
+            <div class="about__fact">
+              <span>Focus</span>
+              <span>AI &amp; Full-Stack</span>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03 — FEATURED PROJECTS (EXACTLY 4)
+         ==================================================================== -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="eyebrow">02 / Selected Projects</span>
+            <h2 class="section-head__title">Four Built <em>Systems.</em></h2>
+          </div>
+          <p class="section-head__right">
+            Each project is live, deployed, and backed by public source code on GitHub. Select any preview or open the live demos directly.
+          </p>
+        </div>
+
+        <div class="projects">
+
+          <!-- PROJECT 01 — Campus Complaint Management System -->
+          <article class="project reveal">
+            <a href="https://ccms-portal-gules.vercel.app/login" target="_blank" rel="noopener noreferrer" class="project__media" data-cursor="Live">
+              <div class="project__browser-bar">
+                <span class="project__dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>ccms-portal-gules.vercel.app</span>
+              </div>
+              <div class="project__img-wrap">
+                <img src="assets/images/project-ccms.webp" alt="Live screenshot of Campus Complaint Management System login portal" class="project__img" width="1280" height="800" loading="eager" decoding="async">
+              </div>
+            </a>
+
+            <div class="project__info">
+              <span class="project__index" aria-hidden="true">01</span>
+              <h3 class="project__title">Campus Complaint Management System</h3>
+              <p class="project__desc">
+                A web-based campus complaint management platform designed to simplify complaint submission, tracking and administrative resolution.
+              </p>
+              <div class="project__links">
+                <a href="https://ccms-portal-gules.vercel.app/login" target="_blank" rel="noopener noreferrer" class="btn btn--primary magnetic">
+                  <span>Live Demo</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/kirthik327/Campus-Complaint-Management-System" target="_blank" rel="noopener noreferrer" class="btn btn--ghost magnetic">
+                  <span>GitHub Repository</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 — Campus Recovery — NIT -->
+          <article class="project project--reverse reveal">
+            <a href="https://campus-recovery-nit.vercel.app/" target="_blank" rel="noopener noreferrer" class="project__media" data-cursor="Live">
+              <div class="project__browser-bar">
+                <span class="project__dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>campus-recovery-nit.vercel.app</span>
+              </div>
+              <div class="project__img-wrap">
+                <img src="assets/images/project-recovery.webp" alt="Live screenshot of Campus Recovery — NIT lost and found platform" class="project__img" width="1280" height="800" loading="eager" decoding="async">
+              </div>
+            </a>
+
+            <div class="project__info">
+              <span class="project__index" aria-hidden="true">02</span>
+              <h3 class="project__title">Campus Recovery — NIT</h3>
+              <p class="project__desc">
+                A campus lost-and-found platform designed to help students report lost belongings, discover found items and improve the recovery process through digital item discovery and matching.
+              </p>
+              <div class="project__links">
+                <a href="https://campus-recovery-nit.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--primary magnetic">
+                  <span>Live Demo</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/kirthik327/Campus-Recovery-NIT" target="_blank" rel="noopener noreferrer" class="btn btn--ghost magnetic">
+                  <span>GitHub Repository</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 — SmartSave AI -->
+          <article class="project reveal">
+            <a href="https://smartsave-ai-blond.vercel.app/" target="_blank" rel="noopener noreferrer" class="project__media" data-cursor="Live">
+              <div class="project__browser-bar">
+                <span class="project__dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>smartsave-ai-blond.vercel.app</span>
+              </div>
+              <div class="project__img-wrap">
+                <img src="assets/images/project-smartsave.webp" alt="Live screenshot of SmartSave AI — Intelligent Financial Companion" class="project__img" width="1280" height="800" loading="eager" decoding="async">
+              </div>
+            </a>
+
+            <div class="project__info">
+              <span class="project__index" aria-hidden="true">03</span>
+              <h3 class="project__title">SmartSave AI — Intelligent Financial Companion</h3>
+              <p class="project__desc">
+                A personal finance management application designed to help users track expenses, understand spending patterns and make more informed financial decisions.
+              </p>
+              <div class="project__links">
+                <a href="https://smartsave-ai-blond.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--primary magnetic">
+                  <span>Live Demo</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/kirthik327/SmartSave-AI---Intelligent-Financial-Companion" target="_blank" rel="noopener noreferrer" class="btn btn--ghost magnetic">
+                  <span>GitHub Repository</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 04 — FORMWERK FW-01 Takt -->
+          <article class="project project--reverse reveal">
+            <a href="https://formwerk-fw01-takt.vercel.app/" target="_blank" rel="noopener noreferrer" class="project__media" data-cursor="Live">
+              <div class="project__browser-bar">
+                <span class="project__dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>formwerk-fw01-takt.vercel.app</span>
+              </div>
+              <div class="project__img-wrap">
+                <img src="assets/images/project-formwerk.webp" alt="Studio photograph from FORMWERK FW-01 Takt industrial product landing page" class="project__img project__img--center" width="1400" height="1050" loading="eager" decoding="async">
+              </div>
+            </a>
+
+            <div class="project__info">
+              <span class="project__index" aria-hidden="true">04</span>
+              <h3 class="project__title">FORMWERK — FW-01 Takt</h3>
+              <p class="project__desc">
+                A conceptual industrial product design studio website featuring an interactive CSS-based 3D mechanical product model, scroll-driven animations and premium product presentation.
+              </p>
+              <div class="project__links">
+                <a href="https://formwerk-fw01-takt.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--primary magnetic">
+                  <span>Live Demo</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/kirthik327/formwerk-fw01-takt" target="_blank" rel="noopener noreferrer" class="btn btn--ghost magnetic">
+                  <span>GitHub Repository</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03 — CERTIFICATIONS & ACHIEVEMENTS (NPTEL ELITE + GOLD)
+         ==================================================================== -->
+    <section id="certifications" class="section section--elevated">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="eyebrow">03 / Certifications &amp; Achievements</span>
+            <h2 class="section-head__title">Academic <em>Distinction.</em></h2>
+          </div>
+          <p class="section-head__right">
+            Recognized performance in foundational deep learning across computer vision and natural language processing.
+          </p>
+        </div>
+
+        <article class="cert-card reveal" aria-label="NPTEL Elite plus Gold certification">
+          <div class="cert-card__main">
+            <span class="cert-card__badge">NPTEL Elite + Gold</span>
+            <h3 class="cert-card__title">Neural Networks for Computer Vision and Natural Language Processing</h3>
+            <p class="cert-card__issuer">Issued through NPTEL — National Programme on Technology Enhanced Learning</p>
+          </div>
+
+          <div class="cert-card__score-box">
+            <span class="cert-card__score-label">Final Score</span>
+            <span class="cert-card__score" data-count="90">90%</span>
+            <span class="cert-card__tier">Elite + Gold Tier</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04 — PROFESSIONAL EXPERIENCE & EDUCATION
+         ==================================================================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="eyebrow">04 / Experience &amp; Education</span>
+            <h2 class="section-head__title">Foundations &amp; <em>Path.</em></h2>
+          </div>
+          <p class="section-head__right">
+            Practical frontend exposure combined with undergraduate training in Information Technology.
+          </p>
+        </div>
+
+        <div class="career-grid">
+          <div class="timeline">
+            <div class="timeline__rail" aria-hidden="true"></div>
+            <div class="timeline__progress" id="timeline-progress" aria-hidden="true"></div>
+
+            <article class="timeline__item reveal">
+              <span class="timeline__org">Xplore IT Corp.</span>
+              <h3 class="timeline__role">Web Development Intern</h3>
+              <p class="timeline__desc">
+                Completed a web development internship focused on practical exposure to website development and frontend technologies.
+              </p>
+            </article>
+
+            <div class="timeline__item timeline__item--open reveal">
+              <span class="timeline__org">Next Chapter</span>
+              <h3 class="timeline__role">Open Slot for Upcoming Role</h3>
+              <p class="timeline__desc">
+                Reserved for future software engineering and AI development internship experiences.
+              </p>
+            </div>
+          </div>
+
+          <aside class="edu-card reveal" aria-label="Education">
+            <span class="eyebrow">Education</span>
+            <span class="edu-card__year">2027</span>
+            <h3 class="edu-card__degree">B.Tech — Information Technology</h3>
+            <p class="edu-card__college">Nehru Institute of Technology, Coimbatore</p>
+            <span class="edu-card__meta">Expected Graduation: 2027</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         05 — TECHNICAL SKILLS (Zero Fake Percentages)
+         ==================================================================== -->
+    <section id="skills" class="section section--elevated">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="eyebrow">05 / Technical Skills</span>
+            <h2 class="section-head__title">Core Stack &amp; <em>Interests.</em></h2>
+          </div>
+          <p class="section-head__right">
+            Languages, frontend tools, backend fundamentals, and areas of ongoing study in artificial intelligence and machine learning.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <span class="skill-group__num">01</span>
+            <h3 class="skill-group__title">Programming</h3>
+            <ul class="skill-tags">
+              <li class="skill-tag">C</li>
+              <li class="skill-tag">Python</li>
+              <li class="skill-tag">Java</li>
+              <li class="skill-tag">JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <span class="skill-group__num">02</span>
+            <h3 class="skill-group__title">Frontend</h3>
+            <ul class="skill-tags">
+              <li class="skill-tag">HTML5</li>
+              <li class="skill-tag">CSS3</li>
+              <li class="skill-tag">React</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <span class="skill-group__num">03</span>
+            <h3 class="skill-group__title">Backend &amp; Database</h3>
+            <ul class="skill-tags">
+              <li class="skill-tag">Node.js</li>
+              <li class="skill-tag">MongoDB</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <span class="skill-group__num">04</span>
+            <h3 class="skill-group__title">Additional Interests</h3>
+            <ul class="skill-tags">
+              <li class="skill-tag">Artificial Intelligence</li>
+              <li class="skill-tag">Machine Learning</li>
+              <li class="skill-tag">Git</li>
+              <li class="skill-tag">GitHub</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         06 — CONTACT
+         ==================================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__left">
+            <span class="eyebrow">06 / Connect</span>
+            <h2 class="section-head__title">Let&apos;s Build <em>Together.</em></h2>
+          </div>
+          <p class="section-head__right">
+            Reach out directly via email, GitHub, or LinkedIn for collaborations, project discussions, or internship opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact__info reveal">
+            <p class="contact__lead">
+              Send a message directly through the form, or reach out using my email and social links below.
+            </p>
+
+            <div class="contact__channels">
+              <a href="mailto:kirthikofficial327@gmail.com" class="channel-link">
+                <span class="channel-link__left">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+                  <span>kirthikofficial327@gmail.com</span>
+                </span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a href="https://github.com/kirthik327" target="_blank" rel="noopener noreferrer" class="channel-link">
+                <span class="channel-link__left">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                  <span>github.com/kirthik327</span>
+                </span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/kirthik-g-67a9132a3/" target="_blank" rel="noopener noreferrer" class="channel-link">
+                <span class="channel-link__left">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                  <span>LinkedIn Profile</span>
+                </span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact__form-wrap reveal">
+            <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+              <!-- Web3Forms Configuration: Paste your free access key from https://web3forms.com/ below -->
+              <input type="hidden" name="access_key" id="web3forms-key" value="ea4c90e0-5524-4a30-ad44-bc6394cdf597">
+              <input type="hidden" name="from_name" value="Kirthik G Portfolio">
+              <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" aria-hidden="true">
+
+              <div class="field">
+                <label for="contact-name" class="field__label">Your Name</label>
+                <input id="contact-name" name="name" type="text" class="field__input" placeholder="Enter your name" autocomplete="name" required minlength="2">
+              </div>
+
+              <div class="field">
+                <label for="contact-email" class="field__label">Your Email</label>
+                <input id="contact-email" name="email" type="email" class="field__input" placeholder="you@example.com" autocomplete="email" required>
+              </div>
+
+              <div class="field">
+                <label for="contact-subject" class="field__label">Subject</label>
+                <input id="contact-subject" name="subject" type="text" class="field__input" placeholder="Project collaboration / Internship" required minlength="2">
+              </div>
+
+              <div class="field">
+                <label for="contact-message" class="field__label">Message</label>
+                <textarea id="contact-message" name="message" class="field__textarea" placeholder="Write your message..." required minlength="10"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary magnetic" id="contact-submit" style="width: 100%; justify-content: space-between;">
+                <span id="contact-submit-label">Send Message</span>
+                <span aria-hidden="true">→</span>
+              </button>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__left">
+          <span class="nav__brand"><span class="nav__dot"></span><span>Kirthik G</span></span>
+          <span class="footer__credit">B.Tech IT · Nehru Institute of Technology, Coimbatore</span>
+        </div>
+
+        <div class="footer__right">
+          <a href="https://github.com/kirthik327" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/kirthik-g-67a9132a3/" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+          </a>
+          <a href="#top" class="btn btn--ghost magnetic">Top ↑</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__wordmark-wrap" aria-hidden="true">
+      <div class="footer__wordmark" id="footer-wordmark">KIRTHIK G</div>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
